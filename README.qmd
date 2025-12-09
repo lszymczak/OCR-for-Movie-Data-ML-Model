@@ -17,6 +17,16 @@ Tesseract is a free alternative that is relatively effective at extracting exact
 Please note, the initial code chunks demonstrate the individual parts of the OCR. Following these is the full loopable model, containing the functionality to go from mp4 to full transcript, and flag videos as having on-screen text or not.
 
 
+Necessary and Useful Packages
+```{python}
+import cv2
+from PIL import Image
+import pytesseract
+import numpy as np
+import re
+import pandas as pd
+```
+
 ## Extraction of every nth frame from video file
 
 This is integral to the text extraction, as retrieving individual frames allows free software such as tesseract to be used. If using this model as a binary text/no-text identifier, retrieving frames less often is acceptable due to increasing the speed of the frame extraction. Additionally, less space will be used due to less frames(images) being created. 
