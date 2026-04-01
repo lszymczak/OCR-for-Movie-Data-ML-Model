@@ -60,7 +60,7 @@ created.
 If greater text accuracy is desired, the frequency of frame capture
 should be increased so that no frames with unique text are dropped.
 Additionally, frequency of frame capture should also be adjusted to
-match the text speed (i.e. if new text flashes on average every 10nd
+match the text speed (i.e. if new text flashes on average every 10th
 frame the chunk should reference 10 below instead of 15). However, this
 is not the intention of this OCR module as tesseract is insufficient to
 accurately collect all text consistently.
